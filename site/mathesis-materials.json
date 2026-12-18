@@ -1,6 +1,9 @@
 {
   "doi": "10.5281/zenodo.24487649",
-  "reading": {},
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.24487648-the-oeis-maximal-bishop-growth-conjecture-an-extension-of-arshon-s/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.24487648-the-oeis-maximal-bishop-growth-conjecture-an-extension-of-arshon-s/zh/"
+  },
   "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24487648-the-oeis-maximal-bishop-growth-conjecture-an-extension-of-arshon-s",
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.24487648-the-oeis-maximal-bishop-growth-conjecture-an-extension-of-arshon-s/",
